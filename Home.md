@@ -17,7 +17,7 @@ This means that you cannot assume that the load and execution of your data-main 
 
 data-mainが終わるまで次のスプリクトは読まれないよー。
 
-#
+#config()
 requirejs.config({
     //By default load any module IDs from js/lib
     baseUrl: 'js/lib',//ライブラリと、your app code 分けてたほうが楽じゃね？ということ。。。
