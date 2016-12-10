@@ -5,7 +5,7 @@ Welcome to the Test_RequireJS wiki!
 The baseUrl is normally set to the same directory
 
 
-#
+#data-main Entry Point
 <!--when require.js loads it will inject another script tag
     (with async attribute) for scripts/main.js-->
 <script data-main="scripts/main" src="scripts/require.js"></script>
